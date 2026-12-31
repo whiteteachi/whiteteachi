@@ -1,5 +1,3 @@
-![whiteteachi under a moonlit mountain sky](./night.svg)
-
 ## Web developer
 
 I build web apps and small tools that automate repetitive work. I like working across the stack, from the interface people use to the APIs and databases behind it.
