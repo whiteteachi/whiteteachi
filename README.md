@@ -1,7 +1,9 @@
-**hey, i’m whiteteachi.**
+**whiteteachi** · Windows development & web apps
 
-i make Windows tools and web apps, usually because something on my PC annoyed me twice.
+I build software for everyday use and study where it spends CPU time and memory.
 
-lately i’ve been trying to get my browser to use less RAM. naturally, i started by building another browser.
+My current project is **Cipher**, a Windows browser built with Rust, Win32 and WebView2. I’m working on how much memory a background tab can give back without making the next tab switch feel slow.
 
-i call this *Schrödinger’s intelligence*. we’ll know which way it went when i open the 40th tab.
+I compare builds using frame times and private working set across the entire process tree. A smaller number in Task Manager only counts if the next click still feels fast.
+
+*Schrödinger’s intelligence* — every optimization is brilliant until the second benchmark.
