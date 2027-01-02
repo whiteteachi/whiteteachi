@@ -1,5 +1,7 @@
-### Schrödinger’s intelligence
+**hey, i’m whiteteachi.**
 
-I’m both a genius and an idiot until I run the benchmarks.
+i make Windows tools and web apps, usually because something on my PC annoyed me twice.
 
-I build Windows tools and web apps. I like figuring out how to make them run faster and use less RAM.
+lately i’ve been trying to get my browser to use less RAM. naturally, i started by building another browser.
+
+i call this *Schrödinger’s intelligence*. we’ll know which way it went when i open the 40th tab.
